@@ -1,0 +1,19 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+venv/
+.venv/
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# test / coverage artefacts
+.pytest_cache/
+.coverage
+htmlcov/
